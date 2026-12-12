@@ -117,7 +117,7 @@ jobs:
           [ "$tagged" = "$GITHUB_SHA" ] || { echo "::error::tag $TAG is on $tagged, not on $GITHUB_SHA"; exit 1; }
 
       - name: Install uv
-        uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: "0.13.8" # exact; keep equal to the dist-check job in ci.yml
           python-version: "3.14"
